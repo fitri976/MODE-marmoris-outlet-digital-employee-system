@@ -15,7 +15,7 @@ This project aims to improve the existing employee attendance system used by Mar
 |---|---|
 |  | System Analyst |
 | Muhammad Fitri bin Mt Asuri  | System Requirement Analysis |
-| | UI Designer |
+| Muhamad Asyraf Fitri bin Amri | UI Designer |
 |  | System Designer |
 
 ## Repository Structure
