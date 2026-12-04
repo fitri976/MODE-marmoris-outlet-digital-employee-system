@@ -1,1 +1,1 @@
-Thw interview question with marmoris outlet manager
+The interview question with marmoris outlet manager
