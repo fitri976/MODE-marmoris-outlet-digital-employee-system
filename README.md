@@ -49,8 +49,8 @@ The project adopts the Waterfall Model, which consists of the following phases:
 |---|---|---|
 | Sayed Muhammad Afif Farhan Bin Sayed Abdullah | System Analyst | M1 – Attendance Management |
 | Muhammad Fitri Bin Mt Asuri | System Requirement Analyst | M2 – Employee and Outlet Management |
-| Muhamad Asyraf Fitri Bin Amri | UI Designer | M3 – Shift Scheduling and Leave Management |
-| Muhammad Amsyar Hadif Bin Md Nazim | System Designer | M4 – Attendance History, Reporting and Payroll |
+| Muhammad Amsyar Hadif Bin Md Nazim | System Designer | M3 – Shift Scheduling and Leave Management |
+| Muhamad Asyraf Fitri bn Amri  | UI Designer | M4 – Attendance History, Reporting and Payroll |
 
 ## Stakeholder
 
