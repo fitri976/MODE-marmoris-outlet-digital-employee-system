@@ -41,6 +41,6 @@ FR01, FR02, FR03, FR04, FR21, FR22, FR23, FR24, FR31, FR34
 
 ## Integration notes
 
-Authentication and account permissions are handled by [M2](../M2-Employee-and-Outlet-Management/README.md). Attendance records support [M4](../M4-Attendance-History-Reporting-and-Payroll/README.md). The external fingerprint terminal is separate from the mobile phone.
+Authentication and account permissions are handled by [M2](../M2 - Employee-and-Outlet-Management/README.md). Attendance records support [M4](../M4-Attendance-History-Reporting-and-Payroll/README.md). The external fingerprint terminal is separate from the mobile phone.
 
 Source: Milestone 2 system design report, version (5); interface and diagram images reproduced from the group report. Review the documentation against the final submitted report before committing.
