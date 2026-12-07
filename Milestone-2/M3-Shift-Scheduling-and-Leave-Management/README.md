@@ -1,7 +1,9 @@
 # M3 - Shift Scheduling and Leave Management
 
 **Project:** M.O.D.E. (Marmoris Outlet Digital Employee-system)
+  
 **Module owner:** Muhamad Asyraf Fitri Bin Amri
+
 **Milestone:** 2 - System Design
 
 ## Use case diagram
