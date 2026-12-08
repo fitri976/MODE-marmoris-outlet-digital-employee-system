@@ -77,8 +77,8 @@ The project adopts the Waterfall Model, which consists of the following phases:
 - [x] Requirement gathering
 - [x] Proposed system scope
 - [x] GitHub repository setup
-- [ ] Milestone 1 submission
-- [ ] Milestone 2 – System design
+- [x] Milestone 1 submission
+- [x] Milestone 2 – System design
 - [ ] Final report
 - [ ] Project presentation
 
